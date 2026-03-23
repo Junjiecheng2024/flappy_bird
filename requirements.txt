@@ -1,0 +1,23 @@
+# Flappy Bird RL - Dependencies
+# PyTorch (>= 2.0 recommended)
+torch>=2.0.0
+torchvision>=0.15.0  # 可选，用于可视化
+
+# Gymnasium 和 Flappy Bird 环境
+gymnasium>=0.29.0
+flappy-bird-gymnasium>=1.0.0
+
+# 数据处理和可视化
+numpy>=1.21.0
+matplotlib>=3.5.0
+Pillow>=9.0.0  # 用于GIF保存
+
+# 游戏画面录制（可选）
+pygame>=2.0.0
+
+# Jupyter支持（可选）
+jupyter>=1.0.0
+ipython>=8.0.0
+
+# 实验结果保存
+pandas>=1.4.0  # 可选，用于结果分析
